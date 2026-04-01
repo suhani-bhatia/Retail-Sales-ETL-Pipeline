@@ -1,0 +1,14 @@
+AUTOMATED ETL PIPELINE SUMMARY REPORT
+====================================
+
+Total Records After Cleaning: 524878
+Total Sales: 10642110.80
+Unique Customers: 4338
+Countries Covered: 38
+
+Top 5 Countries by Sales:
+- United Kingdom: 9001744.09
+- Netherlands: 285446.34
+- EIRE: 283140.52
+- Germany: 228678.40
+- France: 209625.37
