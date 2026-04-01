@@ -92,7 +92,8 @@ The Tableau dashboard provides an overview of:
 - Top countries by revenue
 - Top customers by revenue
 
-*(Add screenshot here once uploaded)*
+<img width="964" height="799" alt="image" src="https://github.com/user-attachments/assets/6ff90394-fc42-46e9-89b4-b6c6a3520604" />
+
 
 ---
 
